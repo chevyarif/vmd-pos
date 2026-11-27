@@ -46,3 +46,6 @@ next-env.d.ts
 .eslintcache
 .turbo
 .swc
+
+# Local DB / Docker volumes (jika ada folder data lokal)
+pgdata/
